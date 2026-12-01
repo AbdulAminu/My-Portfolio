@@ -1,0 +1,734 @@
+.skills-body {
+  background-color: rgb(5, 4, 4);
+  min-height: 100vh;
+  min-height: 100svh;
+  width: 100%;
+}
+.skills-container {
+   flex: 1;
+  padding: 3rem ; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 3rem;
+  
+}
+.footer-B{
+  text-align: center;
+  color: rgb(197, 197, 197);
+  margin-top: 7rem;
+}
+.skill-heading {
+  color: white;
+  text-align: center;
+  padding-top: 10rem;
+}
+.skill-A,
+.skill-B,
+.skill-C,
+.skill-D,
+.skill-E,
+.skill-F,
+.skill-G {
+  background-color: white;
+  width: 5rem;
+  padding: 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  flex-direction: column;
+  font-size: 1.1rem;
+  border-radius: 6px;
+  font-family: "Rye", serif;
+  font-weight: 400;
+  font-style: normal;
+  transition: all 0.2s ease-in-out;
+  box-shadow: 2px 0px 142px -50px rgba(16, 137, 143, 1);
+  -webkit-box-shadow: 2px 0px 142px -50px rgba(16, 137, 143, 1);
+  -moz-box-shadow: 2px 0px 142px -50px rgba(16, 137, 143, 1);
+}
+.skill-A:hover,
+.skill-B:hover,
+.skill-C:hover,
+.skill-D:hover,
+.skill-E:hover,
+.skill-F:hover,
+.skill-G:hover {
+  transform: translateY(-30px);
+}
+.Skills {
+  display: flex;
+  gap: 2rem;
+}
+.skill-image {
+  height: 1.4rem;
+}
+@media (min-width: 300px) and (max-width: 350px) {
+  .Skills {
+    display: flex;
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+  }
+  .skills-body {
+    padding-top: 6rem;
+
+   
+  }
+  .skills-container {
+    margin-bottom: 8rem;
+    margin-top: 2rem;
+  }
+  .footer-B {
+    margin-top: auto;
+    padding: 1rem;
+    text-align: center;
+    color: aquamarine;
+    font-size: 0.9rem;
+    
+  }
+  .skill-A,
+  .skill-B,
+  .skill-C,
+  .skill-D,
+  .skill-E,
+  .skill-F,
+  .skill-G {
+    font-size: 0.9rem;
+    padding: 0.5rem;
+  }
+  .skill-heading {
+    font-size: 1.7rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+}
+@media (min-width: 351px) and (max-width: 400px) {
+  .Skills {
+    display: flex;
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+  }
+  .skills-body {
+    padding-top: 6rem;
+    height: 100%;
+    border: 5px solid green;
+  }
+  .skills-container {
+    margin-bottom: 9rem;
+    margin-top: 2rem;
+  }
+  .footer-B {
+    
+    margin-top: auto;
+    padding: 1rem;
+    text-align: center;
+    color: rgb(146, 146, 146);
+    font-size: 0.9rem;
+  }
+  .skill-A,
+  .skill-B,
+  .skill-C,
+  .skill-D,
+  .skill-E,
+  .skill-F,
+  .skill-G {
+    font-size: 0.9rem;
+    padding: 0.5rem;
+  }
+  .skill-heading {
+    font-size: 1.7rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+}
+@media (min-width: 401px) and (max-width: 410px) {
+  .Skills {
+    display: flex;
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+  }
+  .skills-body {
+    padding-top: 6rem;
+    height: 100%;
+    border: 5px solid green;
+  }
+  .skills-container {
+    margin-bottom: 9rem;
+    margin-top: 2rem;
+  }
+  .footer-B {
+    
+    margin-top: auto;
+    padding: 1rem;
+    text-align: center;
+    color: rgb(146, 146, 146);
+    font-size: 0.9rem;
+  }
+  .skill-A,
+  .skill-B,
+  .skill-C,
+  .skill-D,
+  .skill-E,
+  .skill-F,
+  .skill-G {
+    font-size: 1rem;
+    padding: 0.9rem;
+  }
+  .skill-heading {
+    font-size: 1.7rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+}
+@media (min-width: 411px) and (max-width: 450px) {
+  .Skills {
+    display: flex;
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+  }
+  .skills-body {
+    padding-top: 6rem;
+    height: 100%;
+    border: 5px solid green;
+  }
+  .skills-container {
+    margin-bottom: 14rem;
+    margin-top: 2rem;
+  }
+  .footer-B {
+    
+    margin-top: auto;
+    padding: 1rem;
+    text-align: center;
+    color: rgb(146, 146, 146);
+    font-size: 0.9rem;
+  }
+  .skill-A,
+  .skill-B,
+  .skill-C,
+  .skill-D,
+  .skill-E,
+  .skill-F,
+  .skill-G {
+    font-size: 0.9rem;
+    padding: 0.5rem;
+  }
+  .skill-heading {
+    font-size: 1.7rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+}
+@media (min-width: 451px) and (max-width: 500px) {
+  .Skills {
+    display: flex;
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+  }
+  .skills-body {
+    padding-top: 6rem;
+    height: 100%;
+    border: 5px solid green;
+  }
+  .skills-container {
+   margin-bottom: clamp(12rem, 14vw, 17rem);
+    margin-top: 2rem;
+  }
+  .footer-B {
+    
+    margin-top: auto;
+    padding: 1rem;
+    text-align: center;
+    color: rgb(146, 146, 146);
+    font-size: 0.9rem;
+  }
+  .skill-A,
+  .skill-B,
+  .skill-C,
+  .skill-D,
+  .skill-E,
+  .skill-F,
+  .skill-G {
+    font-size: 1rem;
+    padding: 1rem;
+  }
+  .skill-heading {
+    font-size: 1.7rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+}
+@media (min-width: 501px) and (max-width: 550px) {
+  .Skills {
+    display: flex;
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+  }
+  .skills-body {
+    padding-top: 6rem;
+    height: 100%;
+    border: 5px solid green;
+  }
+  .skills-container {
+   margin-bottom: clamp(12rem, 14vw, 17rem);
+    margin-top: 2rem;
+  }
+  .footer-B {
+    
+    margin-top: auto;
+    padding: 1rem;
+    text-align: center;
+    color: rgb(146, 146, 146);
+    font-size: 0.9rem;
+  }
+  .skill-A,
+  .skill-B,
+  .skill-C,
+  .skill-D,
+  .skill-E,
+  .skill-F,
+  .skill-G {
+    font-size: 1rem;
+    padding: 1rem;
+  }
+  .skill-heading {
+    font-size: 1.7rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+}
+@media (min-width: 551px) and (max-width: 600px) {
+  .Skills {
+    display: flex;
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+  }
+  .skills-body {
+    padding-top: 6rem;
+    height: 100%;
+    border: 5px solid green;
+  }
+  .skills-container {
+   margin-bottom: clamp(18rem, 14vw, 17rem);
+    margin-top: 2rem;
+  }
+  .footer-B {
+    
+    margin-top: auto;
+    padding: 1rem;
+    text-align: center;
+    color: rgb(146, 146, 146);
+    font-size: 0.9rem;
+  }
+  .skill-A,
+  .skill-B,
+  .skill-C,
+  .skill-D,
+  .skill-E,
+  .skill-F,
+  .skill-G {
+    font-size: 1rem;
+    padding: 1rem;
+  }
+  .skill-heading {
+    font-size: 1.7rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+}
+@media (min-width: 601px) and (max-width: 650px) {
+  .Skills {
+    display: flex;
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+  }
+  .skills-body {
+    padding-top: 6rem;
+    height: 100%;
+    border: 5px solid green;
+  }
+  .skills-container {
+   margin-bottom: clamp(19rem, 14vw, 17rem);
+    margin-top: 2rem;
+  }
+  .footer-B {
+    
+    margin-top: auto;
+    padding: 1rem;
+    text-align: center;
+    color: rgb(146, 146, 146);
+    font-size: 0.9rem;
+  }
+  .skill-A,
+  .skill-B,
+  .skill-C,
+  .skill-D,
+  .skill-E,
+  .skill-F,
+  .skill-G {
+    font-size: 1rem;
+    padding: 1rem;
+  }
+  .skill-heading {
+    font-size: 1.7rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+}
+@media (min-width: 651px) and (max-width: 700px) {
+  .Skills {
+    display: flex;
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+  }
+  .skills-body {
+    padding-top: 6rem;
+    height: 100%;
+    border: 5px solid green;
+  }
+  .skills-container {
+   margin-bottom: clamp(19rem, 14vw, 17rem);
+    margin-top: 2rem;
+  }
+  .footer-B {
+    
+    margin-top: auto;
+    padding: 1rem;
+    text-align: center;
+    color: rgb(146, 146, 146);
+    font-size: 0.9rem;
+  }
+  .skill-A,
+  .skill-B,
+  .skill-C,
+  .skill-D,
+  .skill-E,
+  .skill-F,
+  .skill-G {
+    font-size: 1rem;
+    padding: 1rem;
+  }
+  .skill-heading {
+    font-size: 1.7rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+}
+@media (min-width: 701px) and (max-width: 750px) {
+  .Skills {
+    display: flex;
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+  }
+  .skills-body {
+    padding-top: 6rem;
+    height: 100%;
+    border: 5px solid green;
+  }
+  .skills-container {
+   margin-bottom: clamp(13rem, 14vw, 17rem);
+    margin-top: 2rem;
+  }
+  .footer-B {
+    
+    margin-top: auto;
+    padding: 1rem;
+    text-align: center;
+    color: rgb(146, 146, 146);
+    font-size: 0.9rem;
+  }
+  .skill-A,
+  .skill-B,
+  .skill-C,
+  .skill-D,
+  .skill-E,
+  .skill-F,
+  .skill-G {
+    font-size: 1.5rem;
+    padding-top: 2rem;
+    padding-left: 4rem;
+    padding-right: 4rem;
+    padding-bottom: 2rem;
+  }
+  .skill-heading {
+    font-size: 1.7rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+}
+@media (min-width: 751px) and (max-width: 800px) {
+  .Skills {
+    display: flex;
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+  }
+  .skills-body {
+    padding-top: 6rem;
+    height: 100%;
+    border: 5px solid green;
+  }
+  .skills-container {
+   margin-bottom: clamp(16rem, 14vw, 17rem);
+    margin-top: 2rem;
+  }
+  .footer-B {
+    
+    margin-top: 16rem;
+    padding: 1rem;
+    text-align: center;
+    color: rgb(146, 146, 146);
+    font-size: 0.9rem;
+  }
+  .skill-A,
+  .skill-B,
+  .skill-C,
+  .skill-D,
+  .skill-E,
+  .skill-F,
+  .skill-G {
+    font-size: 1.5rem;
+    padding-top: 2rem;
+    padding-left: 4rem;
+    padding-right: 4rem;
+    padding-bottom: 2rem;
+  }
+  .skill-heading {
+    font-size: 2.5rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-top: 6rem;
+  }
+
+}
+@media (min-width: 801px) and (max-width: 900px) {
+  .Skills {
+    display: flex;
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+  }
+  .skills-body {
+    padding-top: 6rem;
+    height: 100%;
+    border: 5px solid green;
+  }
+  .skills-container {
+   margin-bottom: clamp(16rem, 14vw, 17rem);
+    margin-top: 2rem;
+  }
+  .footer-B {
+    
+    margin-top: 16rem;
+    padding: 1rem;
+    text-align: center;
+    color: rgb(146, 146, 146);
+    font-size: 0.9rem;
+  }
+  .skill-A,
+  .skill-B,
+  .skill-C,
+  .skill-D,
+  .skill-E,
+  .skill-F,
+  .skill-G {
+    font-size: 1.5rem;
+    padding-top: 2rem;
+    padding-left: 4rem;
+    padding-right: 4rem;
+    padding-bottom: 2rem;
+  }
+  .skill-heading {
+    font-size: 2.5rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-top: 6rem;
+  }
+
+}
+@media (min-width: 901px) and (max-width: 950px) {
+  .Skills {
+    display: flex;
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+  }
+  .skills-body {
+    padding-top: 6rem;
+    height: 100%;
+    border: 5px solid green;
+  }
+  .skills-container {
+   margin-bottom: clamp(16rem, 14vw, 17rem);
+    margin-top: 2rem;
+  }
+  .footer-B {
+    
+    margin-top: 16rem;
+    padding: 1rem;
+    text-align: center;
+    color: rgb(146, 146, 146);
+    font-size: 0.9rem;
+  }
+  .skill-A,
+  .skill-B,
+  .skill-C,
+  .skill-D,
+  .skill-E,
+  .skill-F,
+  .skill-G {
+    font-size: 1.5rem;
+    padding-top: 2rem;
+    padding-left: 4rem;
+    padding-right: 4rem;
+    padding-bottom: 2rem;
+  }
+  .skill-heading {
+    font-size: 2.5rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-top: 6rem;
+  }
+
+}
+@media (min-width: 951px) and (max-width: 1000px) {
+  .Skills {
+    display: flex;
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+  }
+  .skills-body {
+    padding-top: 6rem;
+    height: 100%;
+    border: 5px solid green;
+  }
+  .skills-container {
+   margin-bottom: clamp(16rem, 14vw, 17rem);
+    margin-top: 2rem;
+  }
+  .footer-B {
+    
+    margin-top: 16rem;
+    padding: 1rem;
+    text-align: center;
+    color: rgb(146, 146, 146);
+    font-size: 0.9rem;
+  }
+  .skill-A,
+  .skill-B,
+  .skill-C,
+  .skill-D,
+  .skill-E,
+  .skill-F,
+  .skill-G {
+    font-size: 1.5rem;
+    padding-top: 2rem;
+    padding-left: 4rem;
+    padding-right: 4rem;
+    padding-bottom: 2rem;
+  }
+  .skill-heading {
+    font-size: 2.5rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-top: 6rem;
+  }
+
+}
+@media (min-width: 1001px)  {
+  .Skills {
+    display: flex;
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+  }
+  .skills-body {
+    padding-top: 6rem;
+    height: 100%;
+    border: 5px solid green;
+  }
+  .skills-container {
+   margin-bottom: clamp(16rem, 14vw, 17rem);
+    margin-top: 2rem;
+  }
+  .footer-B {
+    
+    margin-top: 16rem;
+    padding: 1rem;
+    text-align: center;
+    color: rgb(146, 146, 146);
+    font-size: 0.9rem;
+  }
+  .skill-A,
+  .skill-B,
+  .skill-C,
+  .skill-D,
+  .skill-E,
+  .skill-F,
+  .skill-G {
+    font-size: 1.5rem;
+    padding-top: 2rem;
+    padding-left: 4rem;
+    padding-right: 4rem;
+    padding-bottom: 2rem;
+  }
+  .skill-heading {
+    font-size: 2.5rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-top: 6rem;
+  }
+
+}

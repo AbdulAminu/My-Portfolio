@@ -1,0 +1,402 @@
+.About-page {
+  background-color: rgb(5, 4, 4);
+  height: 100%;
+ 
+}
+.About-Head {
+  color: white;
+  text-align: center;
+  padding-top: 7rem;
+}
+.About-me {
+  width: 50rem;
+  padding: 2rem;
+  color: white;
+  background-color: rgb(15, 8, 8);
+  line-height: 2;
+  border: 2px solid rgb(16, 137, 143);
+  border-radius: 1rem;
+ box-shadow: 2px 0px 71px -13px rgba(16,137,143,0.86);
+-webkit-box-shadow: 2px 0px 71px -13px rgba(16,137,143,0.86);
+-moz-box-shadow: 2px 0px 71px -13px rgba(16,137,143,0.86);
+  transition: all 0.3s ease-in-out;
+}
+.About-wrap {
+  padding: 2rem;
+}
+.Education {
+  padding: 2rem;
+  color: white;
+  background-color: rgb(15, 8, 8);
+  line-height: 2;
+  border: 2px solid rgb(16, 137, 143);
+  border-radius: 1rem;
+  width: 50rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  box-shadow: 2px 0px 71px -13px rgba(16,137,143,0.86);
+-webkit-box-shadow: 2px 0px 71px -13px rgba(16,137,143,0.86);
+-moz-box-shadow: 2px 0px 71px -13px rgba(16,137,143,0.86);
+  transition: all 0.3s ease-in-out;
+  margin-bottom: 2rem;
+}
+.About-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  justify-content: center;
+  align-items: center;
+}
+.university {
+  display: flex;
+  justify-content: space-between;
+}
+.degree {
+  display: flex;
+  justify-content: space-between;
+}
+.services{
+    margin-top: 1rem;
+}
+.my-services {
+  list-style: none;
+  margin-top: 1rem;
+  
+}
+.footer-A{
+  text-align: center;
+  color: white;
+}
+.icon{
+    margin-right: 1rem;
+}
+.my-heading{
+    text-align: center;
+}
+.my-education{
+    text-align: center;
+}
+@media(min-width:300px) and (max-width:330px){
+      .About-me{
+        width: 18rem;
+        font-size: 0.7rem;
+        padding: 0.9rem;
+
+      }
+      .Education{
+        width: 18rem;
+        font-size: 0.7rem;
+         padding: 0.9rem;
+
+       
+      }
+      .About-page{
+        height: 100%;
+        padding-top:5rem;
+      }
+      .footer-A{
+        margin-top: 3rem;
+        color: rgb(152, 151, 151);
+        font-size: 0.8rem;
+        text-align: center;
+      }
+      
+}
+@media(min-width:331px) and (max-width:350px){
+      .About-me{
+        width: 19rem;
+        font-size: 0.7rem;
+         padding: 0.9rem;
+
+
+      }
+      .Education{
+        width: 19rem;
+        font-size: 0.7rem;
+         padding: 0.9rem;
+
+       
+      }
+      .About-page{
+        height: 100%;
+        padding-top:5rem;
+      }
+      .footer-A{
+        margin-top: 3rem;
+        color: rgb(152, 151, 151);
+        font-size: 0.8rem;
+        text-align: center;
+      }
+      
+}
+@media(min-width:351px) and (max-width:400px){
+      .About-me{
+        width: 21rem;
+        font-size: 0.7rem;
+         padding: 0.9rem;
+
+
+      }
+      .Education{
+        width: 21rem;
+        font-size: 0.7rem;
+         padding: 0.9rem;
+
+       
+      }
+      .About-page{
+        height: 100%;
+        padding-top:5rem;
+      }
+      .footer-A{
+        margin-top: 3rem;
+        color: rgb(152, 151, 151);
+        font-size: 0.8rem;
+        text-align: center;
+      }
+      
+}
+@media(min-width:401px) and (max-width:450px){
+      .About-me{
+        width: 24rem;
+        font-size: 0.9rem;
+         padding: 0.9rem;
+
+
+      }
+      .Education{
+        width: 24rem;
+        font-size: 0.9rem;
+         padding: 0.9rem;
+
+       
+      }
+      .About-page{
+        height: 100%;
+        padding-top:5rem;
+      }
+      .footer-A{
+        margin-top: 3rem;
+        color: rgb(152, 151, 151);
+        font-size: 0.8rem;
+        text-align: center;
+      }
+      
+}
+@media(min-width:451px) and (max-width:500px){
+      .About-me{
+        width: 27rem;
+        font-size: 1rem;
+         padding: 0.9rem;
+
+
+      }
+      .Education{
+        width: 27rem;
+        font-size: 1rem;
+         padding: 0.9rem;
+
+       
+      }
+      .About-page{
+        height: 100%;
+        padding-top:5rem;
+      }
+      .footer-A{
+        margin-top: 3rem;
+        color: rgb(152, 151, 151);
+        font-size: 0.8rem;
+        text-align: center;
+      }
+      
+}
+@media(min-width:501px) and (max-width:550px){
+      .About-me{
+        width: 30rem;
+        font-size: 1rem;
+         padding: 0.9rem;
+
+
+      }
+      .Education{
+        width: 30rem;
+        font-size: 1rem;
+         padding: 0.9rem;
+
+       
+      }
+      .About-page{
+        height: 100%;
+        padding-top:5rem;
+      }
+      .footer-A{
+        margin-top: 3rem;
+        color: rgb(152, 151, 151);
+        font-size: 0.8rem;
+        text-align: center;
+      }
+      
+}
+@media(min-width:551px) and (max-width:600px){
+      .About-me{
+        width: 33rem;
+        font-size: 1rem;
+         padding: 0.9rem;
+
+
+      }
+      .Education{
+        width: 33rem;
+        font-size: 1rem;
+         padding: 0.9rem;
+
+       
+      }
+      .About-page{
+        height: 100%;
+        padding-top:5rem;
+      }
+      .footer-A{
+        margin-top: 3rem;
+        color: rgb(152, 151, 151);
+        font-size: 0.8rem;
+        text-align: center;
+      }
+      
+}
+@media(min-width:601px) and (max-width:650px){
+      .About-me{
+        width: 36rem;
+        font-size: 1.1rem;
+         padding: 0.9rem;
+
+
+      }
+      .Education{
+        width: 36rem;
+        font-size: 1.1rem;
+         padding: 0.9rem;
+
+       
+      }
+      .About-page{
+        height: 100%;
+        padding-top:5rem;
+      }
+      .footer-A{
+        margin-top: 3rem;
+        color: rgb(152, 151, 151);
+        font-size: 0.8rem;
+        text-align: center;
+      }
+      
+}
+@media(min-width:651px) and (max-width:700px){
+      .About-me{
+        width: 39rem;
+        font-size: 1.1rem;
+         padding: 0.9rem;
+
+
+      }
+      .Education{
+        width: 39rem;
+        font-size: 1.1rem;
+         padding: 0.9rem;
+
+       
+      }
+      .About-page{
+        height: 100%;
+        padding-top:5rem;
+      }
+      .footer-A{
+        margin-top: 3rem;
+        color: rgb(152, 151, 151);
+        font-size: 0.8rem;
+        text-align: center;
+      }
+      
+}
+@media(min-width:701px) and (max-width:750px){
+      .About-me{
+        width: 41rem;
+        font-size: 1.1rem;
+         padding: 0.9rem;
+
+
+      }
+      .Education{
+        width: 41rem;
+        font-size: 1.1rem;
+         padding: 0.9rem;
+
+       
+      }
+      .About-page{
+        height: 100%;
+        padding-top:5rem;
+      }
+      .footer-A{
+        margin-top: 3rem;
+        color: rgb(152, 151, 151);
+        font-size: 0.8rem;
+        text-align: center;
+      }
+      
+}
+@media(min-width:751px) and (max-width:800px){
+      .About-me{
+        width: 45rem;
+        font-size: 1.1rem;
+         padding: 0.9rem;
+
+
+      }
+      .Education{
+        width: 45rem;
+        font-size: 1.1rem;
+         padding: 0.9rem;
+
+       
+      }
+      .About-page{
+        height: 100%;
+        padding-top:5rem;
+      }
+      .footer-A{
+        margin-top: 3rem;
+        color: rgb(152, 151, 151);
+        font-size: 0.8rem;
+        text-align: center;
+      }
+      
+}
+@media(min-width:801px) and (max-width:850px){
+      .About-me{
+        width: 48rem;
+        font-size: 1.1rem;
+         padding: 0.9rem;
+
+
+      }
+      .Education{
+        width: 48rem;
+        font-size: 1.1rem;
+         padding: 0.9rem;
+
+       
+      }
+      .About-page{
+        height: 100%;
+        padding-top:5rem;
+      }
+      .footer-A{
+        margin-top: 3rem;
+        color: rgb(152, 151, 151);
+        font-size: 0.8rem;
+        text-align: center;
+      }
+      
+}
